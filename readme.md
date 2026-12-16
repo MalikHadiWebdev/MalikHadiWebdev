@@ -1,50 +1,100 @@
-# 💫 About Me:
-🔭 I’m currently working on: My Final Year Project **AI Powered Smart Attendance Management and Classroom Monitoring System** (Web + Mobile).<br>
-👯 I’m looking to collaborate on: **Frontend development, UI/UX design, and MERN stack projects**.<br>
-🤝 I’m looking for help with: **AI integrations, camera-based monitoring, and performance optimization**.<br>
-🌱 I’m currently learning: **Next.js, React Native, and MongoDB**.<br>
-💬 Ask me about: **Web Development (MERN), UI/UX, Graphic Design, and Video Editing**.<br>
-⚡ Fun fact: I'm a **polyglot** who knows **five programming languages** (JavaScript, Python, C, C++, and Dart).<br>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Malik%20Hadi%20Zulfiqar&fontSize=48&fontAlignY=36&animation=fadeIn" width="100%" alt="Hi, I'm Malik Hadi Zulfiqar" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;MERN+%26+Next.js;AI+%26+Automation;IoT" alt="Full-Stack Developer, MERN and Next.js, AI and Automation, IoT" />
+</p>
+
+I build web and mobile apps with the MERN stack and Next.js, and connect them to AI and hardware. Based in Rawalpindi, Pakistan 🇵🇰
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-malikhadi.me-181717?style=for-the-badge&logo=githubpages&logoColor=white)](https://malikhadi.me)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://www.linkedin.com/in/malik-hadi-zulfiqar-5a932a29b/)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@webnchill)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/malikhadi.4)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/hadi.malikhadi.1/)
 
 ---
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/hadi.malikhadi.1/)  
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/malikhadi.4)  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/malik-hadi-zulfiqar-5a932a29b/)  
-[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://www.youtube.com/@webnchill)  
+## 💫 About Me
+
+- 💼 **Web Developer** at **Soft Wise Solutions** (since December 2024)
+- 🎓 Graduate of **UIIT, PMAS Arid Agriculture University** (2026), CGPA 3.75
+- 🏛️ **General Secretary**, Aridian Array Software Society (AASS)
+- 🔭 Working on an **AI-powered attendance and classroom monitoring system**
+- 🌱 Exploring **workflow automation** with n8n
+- 👯 Open to collaborating on **MERN / Next.js, AI integration and IoT** projects
+- 💬 Ask me about **web development, UI/UX, graphic design and video editing**
+- ⚡ Fun fact: I write code in **JavaScript, Python, C, C++ and Dart**
 
 ---
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) 
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) 
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) 
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) 
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) 
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) 
-![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white) 
-![GitHub](https://img.shields.io/badge/github-1817173.svg?style=for-the-badge&logo=github&logoColor=white) 
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) 
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) 
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) 
-![Adobe Photoshop](https://img.shields.io/badge/Photoshop-3C327B.svg?style=for-the-badge&logo=adobephotoshop&logoColor=white) 
-![Adobe Illustrator](https://img.shields.io/badge/Illustrator-FF7C00.svg?style=for-the-badge&logo=adobeillustrator&logoColor=white) 
-![Adobe Premiere Pro](https://img.shields.io/badge/Premiere%20Pro-A560FF.svg?style=for-the-badge&logo=adobepremierepro&logoColor=white) 
-![After Effects](https://img.shields.io/badge/After%20Effects-A560FF.svg?style=for-the-badge&logo=adobeaftereffects&logoColor=white)
-![Filmora](https://img.shields.io/badge/Filmora-8BC3FC.svg?style=for-the-badge&logo=filmora&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-008000.svg?style=for-the-badge&logo=chatgpt&logoColor=white) 
-![Claude](https://img.shields.io/badge/Claude-6B46C2.svg?style=for-the-badge&logo=claude&logoColor=white) 
-![Gemini](https://img.shields.io/badge/Gemini-F8DC32.svg?style=for-the-badge&logo=gemini&logoColor=white) 
----
+## 🚀 Featured Projects
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=merko)
+| Project | What it does | Built with |
+| --- | --- | --- |
+| **GoldBiz** (at Soft Wise Solutions) | Web and Android platform for managing gold market associations. I built its frontend and backend | Next.js, Node.js, Express, MongoDB |
+| **Ikramullah Shahid Digital Archive** (at Soft Wise Solutions) | English and Urdu archive of literary, political and social records | Next.js, Express, MongoDB |
+| **School Management System** (at Soft Wise Solutions) | School management with dual-gender wing support and a parent portal | TypeScript, Node.js, MongoDB |
+| **Asaan Venue** (in development) | Affordable management system for wedding halls | Next.js, PostgreSQL |
+| **AI Based Class Monitor** (Final Year Project, team of two) | Automated attendance and classroom monitoring on web and mobile | Next.js, React Native, Node.js, Python, ArcFace, MediaPipe, MongoDB Atlas |
+| **AASS Summer Course Portal** | Student registration, fee collection, enrollment and attendance | MERN, JWT |
+| **RAG AI Chatbot** | Chatbot that answers using retrieval-augmented generation | RAG |
 
 ---
 
-[![](https://visitcount.itsvg.in/api?id=MalikHadiWebdev&icon=0&color=1)](https://visitcount.itsvg.in)
+## 💻 Tech Stack
+
+**Frontend & Mobile**
+
+![Frontend & Mobile icons](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap)
+
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+**Backend & Database**
+
+![Backend & Database icons](https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres,supabase)
+
+**AI & IoT**
+
+![AI & IoT icons](https://skillicons.dev/icons?i=python,c,cpp,dart)
+
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=mediapipe&logoColor=white)
+![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+
+**DevOps & Tools**
+
+![DevOps & Tools icons](https://skillicons.dev/icons?i=git,github,ubuntu,nginx,postman)
+
+![PM2](https://img.shields.io/badge/PM2-2B037A?style=for-the-badge&logo=pm2&logoColor=white)
+![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white)
+
+**Design & Video**
+
+![Design & Video icons](https://skillicons.dev/icons?i=figma,ps,ai,pr,ae)
+
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge)
+![Filmora](https://img.shields.io/badge/Filmora-07273D?style=for-the-badge&logo=wondersharefilmora&logoColor=white)
+
+**AI Assistants**
+
+![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+
+---
+
+## 🐍 My Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MalikHadiWebdev/MalikHadiWebdev/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MalikHadiWebdev/MalikHadiWebdev/output/github-snake.svg" />
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/MalikHadiWebdev/MalikHadiWebdev/output/github-snake.svg" width="100%" />
+</picture>
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=MalikHadiWebdev&label=Profile+views&style=for-the-badge&color=6DA55F" alt="Profile views" />
+</p>
